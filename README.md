@@ -18,6 +18,7 @@
 
 | Project | Description |
 | :--- | :--- |
+| [Note Focus Directory](https://github.com/cyberload27/note-focus-directory) **(Prototype)** | A workspace for notes, inventory records, folders, and spreadsheets. [Live demo](https://cyberload27.github.io/note-focus-directory/) |
 | [Task Focus Calendar](https://github.com/cyberload27/task-focus-calendar) | A privacy-first productivity calendar with custom tasks, progress tracking, and offline support. [Live demo](https://cyberload27.github.io/task-focus-calendar/) |
 
 ## Languages & tools
